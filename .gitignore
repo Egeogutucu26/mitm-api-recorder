@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# API recorder output and mitmproxy certificates/state
+*.jsonl
+*.mitm
+*.pem
+.mitmproxy/
